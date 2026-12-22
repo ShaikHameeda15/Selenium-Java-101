@@ -1,0 +1,15 @@
+# Maven generated files
+target/
+
+# TestNG reports
+test-output/
+
+# IDE files
+.idea/
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
