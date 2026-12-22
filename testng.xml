@@ -39,15 +39,4 @@
         </classes>
     </test>
 
-    <!-- Internet Explorer 11 + Windows 10 -->
-    <test name="Internet Explorer Windows 10">
-        <parameter name="browser" value="internet explorer"/>
-        <parameter name="browserVersion" value="11.0"/>
-        <parameter name="platform" value="Windows 10"/>
-
-        <classes>
-            <class name="tests.GridTest"/>
-        </classes>
-    </test>
-
 </suite>
